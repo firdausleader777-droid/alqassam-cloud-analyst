@@ -1,0 +1,8 @@
+{
+  "name": "Remix POS Al-Qassam Analyst developer",
+  "description": "Sistem Kasir \u0026 Analitik Penjualan, Manajemen Stok \u0026 Stok Min, serta Panduan Create Table Supabase",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@media print {
+  @page {
+    margin: 0;
+    size: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  #receipt-print-area,
+  #receipt-print-area *,
+  #a4-print-area,
+  #a4-print-area * {
+    visibility: visible;
+    color: #000000 !important;
+    border-color: #000000 !important;
+  }
+
+  #receipt-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0.8mm 1.2mm !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: 'Consolas', 'Courier New', 'Liberation Mono', Monaco, monospace !important;
+    -webkit-font-smoothing: none !important;
+    text-rendering: geometricPrecision !important;
+    font-variant-numeric: tabular-nums !important;
+    line-height: 1.15 !important;
+  }
+
+  #receipt-print-area[data-paper='58mm'] {
+    width: 48mm !important;
+    max-width: 48mm !important;
+    padding: 0.5mm 1mm !important;
+    font-size: 9.5px !important;
+    line-height: 1.15 !important;
+  }
+
+  #receipt-print-area[data-paper='58mm'][data-scale='large'] {
+    font-size: 10.5px !important;
+  }
+
+  #receipt-print-area[data-paper='76mm'] {
+    width: 66mm !important;
+    max-width: 66mm !important;
+    font-size: 10.5px !important;
+  }
+
+  #receipt-print-area[data-paper='80mm'] {
+    width: 72mm !important;
+    max-width: 72mm !important;
+    font-size: 11px !important;
+  }
+
+  #receipt-print-area[data-paper='80mm'][data-scale='large'] {
+    font-size: 12.5px !important;
+  }
+
+  #receipt-print-area img {
+    filter: grayscale(100%) contrast(300%) !important;
+    image-rendering: crisp-edges !important;
+  }
+
+  /* Back-Office Normal Printer / PDF A4 Print Style */
+  #a4-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    max-width: 210mm !important;
+    margin: 0 auto !important;
+    padding: 8mm 10mm !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #a4-print-area thead {
+    display: table-header-group !important;
+  }
+
+  #a4-print-area tr {
+    page-break-inside: avoid !important;
+  }
+
+  #a4-print-area tfoot {
+    display: table-footer-group !important;
+  }
+
+  .receipt-modal-overlay {
+    background: transparent !important;
+    position: static !important;
+  }
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+  <!-- Background Rounded Rect -->
+  <rect width="512" height="512" rx="128" fill="url(#bg)" />
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="url(#glow)" stroke-width="8" opacity="0.4" />
+  
+  <!-- POS Cash Register / Store Icon -->
+  <g transform="translate(106, 96)" fill="none" stroke="#f8fafc" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Screen Header -->
+    <rect x="20" y="20" width="260" height="150" rx="20" fill="#0f172a" stroke="url(#glow)" stroke-width="16" />
+    <!-- Screen Content / Cash Lines -->
+    <path d="M60 70 h180" stroke="#38bdf8" stroke-width="14" />
+    <path d="M60 110 h110" stroke="#34d399" stroke-width="14" />
+    <circle cx="215" cy="110" r="14" fill="#34d399" stroke="none" />
+    
+    <!-- Register Base & Stand -->
+    <path d="M120 170 v40 h60 v-40" fill="#1e293b" />
+    <path d="M0 250 l35 -40 h230 l35 40 z" fill="#1e293b" stroke="url(#glow)" stroke-width="14" />
+    
+    <!-- Drawer / Cash Slot -->
+    <rect x="25" y="250" width="250" height="70" rx="14" fill="#090d16" stroke="#f8fafc" stroke-width="14" />
+    <path d="M90 285 h120" stroke="#38bdf8" stroke-width="12" />
+    <circle cx="60" cy="285" r="8" fill="#f59e0b" stroke="none" />
+  </g>
+</svg>
